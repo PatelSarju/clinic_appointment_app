@@ -60,7 +60,7 @@ from db_utils import (
 load_dotenv()
 
 # Base URL used when showing newly registered doctors their full clinic portal link
-APP_BASE_URL = "https://clinic-appointment-app.streamlit.app"
+APP_BASE_URL = "https://clinic-appointment-booking-app.streamlit.app"
 USER_MANUAL_URL = "https://docs.google.com/document/d/15OACj6GN6w9M8siSTiQtfVWBtBGzKg1quR4c96QCLf8/edit?tab=t.0#heading=h.ukj5ixvwwamk"
 
 # Owner contact info shown on the default landing page for clinics wanting to purchase
