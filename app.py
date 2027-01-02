@@ -63,11 +63,6 @@ load_dotenv()
 APP_BASE_URL = "https://clinic-appointment-booking-app.streamlit.app"
 USER_MANUAL_URL = "https://docs.google.com/document/d/15OACj6GN6w9M8siSTiQtfVWBtBGzKg1quR4c96QCLf8/edit?tab=t.0#heading=h.ukj5ixvwwamk"
 
-# Owner contact info shown on the default landing page for clinics wanting to purchase
-# OWNER_CONTACT_NAME = "Sarju Patel"
-# OWNER_CONTACT_PHONE = "+91 70166 23526"
-# OWNER_CONTACT_EMAIL = "sarjupatel2907@gmail.com"
-
 # Current date in India Standard Time (IST)
 today_ist = datetime.now(ZoneInfo("Asia/Kolkata")).date()
 
