@@ -1,7 +1,7 @@
 # 🏥 Clinic Appointment Portal
 
 ✨ A simple, multi-clinic online appointment booking and management web app built with **Streamlit** and **SQLite**.  
-🩺 Each clinic gets its own private booking link, isolated patient records, flexible branch schedules, and a secure Doctor Admin Dashboard.
+🩺 Each clinic gets its own private booking link, isolated patient records, flexible 7-day branch schedules, custom slot intervals, and a secure Doctor Admin Dashboard.
 
 ---
 
@@ -45,7 +45,7 @@
 
 - 1️⃣ Open `/?panel=new_clinic` and enter the **Registration Access Code**.
 - 2️⃣ Fill in your Clinic ID, Clinic Name, Doctor Name, Username, Password, Contact Number, and select a Plan.
-- 3️⃣ Save your unique **Clinic Portal Link** and grab the **User Manual** from the confirmation screen.
+- 3️⃣ Save your unique **Clinic Portal Link** and click **📘 Open / Download User Manual** to save the guide.
 - 4️⃣ Open your link, switch to the **Doctor Admin Dashboard** tab, and log in.
 - 5️⃣ Expand **Clinic Settings** to update your logo, contact number, default hours, and Google Drive folder URL.
 - 6️⃣ Expand **Clinic Branches, Addresses, Weekly Hours & Slot Interval** to set up each branch's Mon–Sun schedule and slot interval (5–120 min).
@@ -64,19 +64,30 @@
 
 ---
 
+## 📂 Project Structure
+
+- 🎈 `app.py` — Main Streamlit web application (all 4 views: registration, owner panel, landing page, clinic portal)
+- 🗄️ `db_utils.py` — SQLite database helpers, multi-tenant logic, 7-day schedules, and slot generation
+- 📦 `requirements.txt` — Python dependencies (`streamlit`, `pandas`, `tzdata`)
+- 📘 `README.md` — Project overview and setup guide
+
+---
+
 ## 🛠️ Tech Stack
 
 - 🐍 **Python** — Core backend logic
 - 🎈 **Streamlit** — Interactive web interface
-- 🗄️ **SQLite (`clinic.db`)** — Lightweight multi-tenant database
+- 🗄️ **SQLite (`clinic.db`)** — Lightweight multi-tenant database (created automatically)
 - 🐼 **Pandas** — Clean tables and summaries
-- 🕒 **ZoneInfo (`Asia/Kolkata`)** — Accurate IST time slots and expiry checks
+- 🕒 **ZoneInfo (`Asia/Kolkata`) + `tzdata`** — Accurate IST time slots and expiry checks across all environments
 
 ---
 
 ## 🚀 Run Locally
 
 - 1️⃣ Clone this repository to your computer.
-- 2️⃣ Install required packages:
-  ```bash
-  pip install streamlit pandas
+- 2️⃣ Add a `requirements.txt` file containing:
+  ```txt
+  streamlit
+  pandas
+  tzdata
