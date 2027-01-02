@@ -90,3 +90,5 @@
   ```txt
   streamlit
   pandas
+  tzdata
+  python-dotenv
