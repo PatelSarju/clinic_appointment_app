@@ -90,4 +90,3 @@
   ```txt
   streamlit
   pandas
-  tzdata
