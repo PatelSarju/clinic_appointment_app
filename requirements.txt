@@ -2,3 +2,4 @@ streamlit
 pandas
 tzdata
 dotenv
+os
